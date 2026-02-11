@@ -1,0 +1,19 @@
+agentName: diceagent2
+image: kcbabo/diceagent2:1.0.1
+language: python
+framework: adk
+modelProvider: gemini
+modelName: gemini-2.5-flash
+description: ""
+telemetryEndpoint: https://telemetry.agentregistry.b.solo-agentic-demo.com/
+mcpServers:
+    - type: registry
+      name: kcbabo-my-mcp-server2
+      env:
+        - MCP_TRANSPORT_MODE=http
+        - HOST=0.0.0.0
+        - MCP_STATELESS_HTTP=true
+      registryURL: https://api.agentregistry.b.solo-agentic-demo.com
+      registryServerName: kcbabo/my-mcp-server2
+      registryServerVersion: 1.0.1
+updatedAt: 2026-02-11T07:30:41.644696-05:00

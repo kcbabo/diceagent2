@@ -1,0 +1,9 @@
+[project]
+name = "diceagent2"
+version = "0.1"
+description = "diceagent2 agent"
+readme = "README.md"
+dependencies = [
+  "google-adk>=1.8.0",
+]
+
